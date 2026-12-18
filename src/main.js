@@ -51,7 +51,7 @@ function bind(){
  const navEl=document.querySelector('#mainNav'); document.querySelector('#mobileToggle').addEventListener('click',()=>{navEl.classList.toggle('open');document.querySelector('#mobileToggle').innerHTML=navEl.classList.contains('open')?icon('x'):icon('menu');createIcons({icons});});
  navEl.querySelectorAll('a').forEach(a=>a.addEventListener('click',()=>navEl.classList.remove('open')));
  document.querySelectorAll('[data-modal]').forEach(b=>b.addEventListener('click',()=>openModal(b.dataset.modal)));
- document.querySelectorAll('[data-product-open]').forEach(b=>b.addEventListener('click',()=>openProduct(Number(b.dataset.product))));
+ document.querySelectorAll('[data-product-open]').forEach(b=>b.addEventListener('click',()=>openProduct(Number(b.dataset.productOpen))));
  document.querySelectorAll('[data-pending]').forEach(a=>a.addEventListener('click',e=>{e.preventDefault();toast('O endereço desta rede social será configurado quando os links oficiais forem fornecidos.');}));
  document.querySelectorAll('[data-static]').forEach(a=>a.addEventListener('click',e=>{e.preventDefault();openPolicy(a.dataset.static);}));
  document.querySelector('#modalClose').addEventListener('click',closeModal);document.querySelector('#modalBackdrop').addEventListener('click',e=>{if(e.target.id==='modalBackdrop')closeModal();});document.addEventListener('keydown',e=>{if(e.key==='Escape')closeModal();});
